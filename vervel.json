@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/stats",
+      "destination": "https://api.sonzaix.indevs.in/stats"
+    },
+    {
+      "source": "/:path*",
+      "destination": "https://api.sonzaix.indevs.in/:path*"
+    }
+  ]
+}
