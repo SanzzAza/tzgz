@@ -1,5 +1,4 @@
-
-const BASE = "https://api.sanzzxd.indevs.in";
+const BASE = "";
 
 async function loadStats() {
   try {
